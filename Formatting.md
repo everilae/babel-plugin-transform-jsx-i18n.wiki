@@ -14,4 +14,4 @@ Expressions could also produce reserved tokens in strings, which would break par
 
     format('Hello [1:{name}]', { name: '[2:Bobby' })
 
-This could possibly be mitigated with automated escaping.
+This could possibly be mitigated with automated escaping, if the expression evaluates to a string and contains reserved tokens.
